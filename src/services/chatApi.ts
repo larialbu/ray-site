@@ -3,13 +3,18 @@ import { ChatMessage } from '../types'
 
 const LOCAL_CHAT_KEY = 'ray_chat_messages_v1'
 
-export function inferSenderName(email?: string | null): string {
+export function inferSenderName(
+  email?: string | null,
+  metadataName?: string | null
+): string {
+  if (metadataName && metadataName.trim()) return metadataName.trim()
   if (!email) return 'Lari'
-  const lower = email.toLowerCase()
-  if (lower.includes('lari')) return 'Lari'
-  if (lower.includes('ray')) return 'Ray'
-  const prefix = email.split('@')[0] || 'Você'
-  return prefix.charAt(0).toUpperCase() + prefix.slice(1)
+  const localPart = (email.split('@')[0] || '').toLowerCase()
+  if (localPart.includes('ray')) return 'Ray'
+  if (localPart.includes('lari')) return 'Lari'
+  return localPart
+    ? localPart.charAt(0).toUpperCase() + localPart.slice(1)
+    : 'Você'
 }
 
 export function getPartnerName(myName: string): string {

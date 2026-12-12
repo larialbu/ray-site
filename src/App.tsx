@@ -77,7 +77,10 @@ export function App() {
 
   const currentUserId = session?.user?.id || 'local-user'
   const currentUserEmail = session?.user?.email || 'lari@local'
-  const currentUserName = inferSenderName(currentUserEmail)
+  const currentUserName = inferSenderName(
+    currentUserEmail,
+    session?.user?.user_metadata?.name as string | undefined
+  )
 
   const showWhisper = (title: string, text: string) => {
     setWhisper({ id: Date.now(), title, text })
