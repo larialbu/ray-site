@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#F9F7F2" />
+  <rect x="28" y="28" width="456" height="456" rx="90" fill="none" stroke="#E4DED3" stroke-width="6" />
+  <!-- Soft sage medallion -->
+  <circle cx="256" cy="256" r="158" fill="#E9EFE9" />
+  <!-- Open book emblem -->
+  <g fill="none" stroke="#5B6D5B" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 184 C232 166, 188 164, 152 174 V318 C188 308, 232 310, 256 328" />
+    <path d="M256 184 C280 166, 324 164, 360 174 V318 C324 308, 280 310, 256 328" />
+    <line x1="256" y1="184" x2="256" y2="328" />
+  </g>
+  <!-- Subtle warm golden star above the open book -->
+  <path
+    d="M256 118 L262 134 L278 136 L266 146 L270 162 L256 153 L242 162 L246 146 L234 136 L250 134 Z"
+    fill="#C79B4B"
+  />
+</svg>

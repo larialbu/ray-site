@@ -20,6 +20,7 @@ import {
   X,
 } from 'lucide-react'
 import { ActiveTab, CustomSection } from '../types'
+import { InstallAppButton } from './InstallAppButton'
 
 export const SECTION_ICONS: Record<string, typeof Bookmark> = {
   bookmark: Bookmark,
@@ -250,6 +251,8 @@ export function Sidebar({
             “One single thread of gold tied me to you.”
           </button>
         )}
+        <InstallAppButton collapsed={collapsed} />
+
         <button
           type="button"
           onClick={onSignOut}
